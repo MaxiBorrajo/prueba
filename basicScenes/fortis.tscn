@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dnugo450cncl4"]
+
+[ext_resource type="Texture2D" uid="uid://dtm5ho2w53h3r" path="res://assets/Default/character_roundRed.png" id="1_6of0a"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bfrd8"]
+radius = 19.0
+height = 60.0
+
+[node name="Fortis" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_6of0a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_bfrd8")

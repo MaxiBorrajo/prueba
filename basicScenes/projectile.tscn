@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://ctsnvi40iq50j"]
+
+[ext_resource type="Texture2D" uid="uid://bj7o60oupisyg" path="res://assets/Retina/effect_blast.png" id="1_6a1vr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6a1vr"]
+radius = 38.0
+
+[node name="RigidBody2D" type="RigidBody2D"]
+
+[node name="EffectBlast" type="Sprite2D" parent="."]
+texture = ExtResource("1_6a1vr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_6a1vr")

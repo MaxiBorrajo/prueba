@@ -1,0 +1,50 @@
+[gd_scene load_steps=4 format=3 uid="uid://cmqn8hh3pim7k"]
+
+[ext_resource type="PackedScene" uid="uid://dfax5ofrrrcru" path="res://basicScenes/suelo.tscn" id="1_p0d82"]
+[ext_resource type="PackedScene" uid="uid://dnugo450cncl4" path="res://basicScenes/fortis.tscn" id="2_ryg0n"]
+[ext_resource type="PackedScene" uid="uid://ctsnvi40iq50j" path="res://basicScenes/projectile.tscn" id="3_ywrwq"]
+
+[node name="Entorno" type="Node2D"]
+position = Vector2(31, 616)
+
+[node name="Suelo" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(0, -48)
+
+[node name="Suelo2" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(127, -86)
+rotation = -0.39400566
+
+[node name="Suelo2" parent="Suelo2" instance=ExtResource("1_p0d82")]
+position = Vector2(127.20241, -39.16947)
+rotation = -0.39400566
+
+[node name="Suelo3" parent="Suelo2" instance=ExtResource("1_p0d82")]
+position = Vector2(70.20241, -15.169472)
+rotation = -0.39400566
+
+[node name="Suelo2" parent="Suelo2/Suelo3" instance=ExtResource("1_p0d82")]
+position = Vector2(187.64493, -38.300278)
+rotation = -0.39400566
+
+[node name="Suelo3" parent="Suelo2/Suelo3" instance=ExtResource("1_p0d82")]
+position = Vector2(130.64493, -14.300276)
+rotation = -0.39400566
+
+[node name="Suelo2" parent="Suelo2/Suelo3/Suelo3" instance=ExtResource("1_p0d82")]
+position = Vector2(187.64493, -38.300278)
+rotation = -0.39400566
+
+[node name="Suelo3" parent="Suelo2/Suelo3/Suelo3" instance=ExtResource("1_p0d82")]
+position = Vector2(130.64493, -14.300276)
+rotation = -0.39400566
+
+[node name="Suelo3" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(70, -62)
+rotation = -0.39400566
+
+[node name="Fortis" parent="." instance=ExtResource("2_ryg0n")]
+position = Vector2(0, -108)
+
+[node name="RigidBody2D" parent="." instance=ExtResource("3_ywrwq")]
+position = Vector2(234, -456.00006)
+rotation = -3.5336063
