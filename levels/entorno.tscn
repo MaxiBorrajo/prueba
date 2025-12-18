@@ -12,38 +12,45 @@ position = Vector2(0, -48)
 
 [node name="Suelo2" parent="." instance=ExtResource("1_p0d82")]
 position = Vector2(127, -86)
-rotation = -0.39400566
-
-[node name="Suelo2" parent="Suelo2" instance=ExtResource("1_p0d82")]
-position = Vector2(127.20241, -39.16947)
-rotation = -0.39400566
-
-[node name="Suelo3" parent="Suelo2" instance=ExtResource("1_p0d82")]
-position = Vector2(70.20241, -15.169472)
-rotation = -0.39400566
-
-[node name="Suelo2" parent="Suelo2/Suelo3" instance=ExtResource("1_p0d82")]
-position = Vector2(187.64493, -38.300278)
-rotation = -0.39400566
-
-[node name="Suelo3" parent="Suelo2/Suelo3" instance=ExtResource("1_p0d82")]
-position = Vector2(130.64493, -14.300276)
-rotation = -0.39400566
-
-[node name="Suelo2" parent="Suelo2/Suelo3/Suelo3" instance=ExtResource("1_p0d82")]
-position = Vector2(187.64493, -38.300278)
-rotation = -0.39400566
-
-[node name="Suelo3" parent="Suelo2/Suelo3/Suelo3" instance=ExtResource("1_p0d82")]
-position = Vector2(130.64493, -14.300276)
-rotation = -0.39400566
+rotation = -0.39400563
 
 [node name="Suelo3" parent="." instance=ExtResource("1_p0d82")]
 position = Vector2(70, -62)
-rotation = -0.39400566
+rotation = -0.39400563
+
+[node name="Suelo4" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(229.41922, -171)
+rotation = -0.78801125
+
+[node name="Suelo5" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(186, -126.957184)
+rotation = -0.78801125
+
+[node name="Suelo6" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(268, -229.66354)
+rotation = -1.182017
+
+[node name="Suelo7" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(303.68652, -417.82306)
+rotation = -1.5760225
+
+[node name="Suelo8" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(304.2891, -355.97943)
+rotation = -1.5760225
+
+[node name="Suelo9" parent="." instance=ExtResource("1_p0d82")]
+position = Vector2(291.18475, -286.99997)
+rotation = -1.182017
 
 [node name="Fortis" parent="." instance=ExtResource("2_ryg0n")]
-position = Vector2(0, -108)
+position = Vector2(11, -119)
+
+[node name="Camera2D" type="Camera2D" parent="Fortis"]
+position = Vector2(1, -2)
+rotation = -0.6343872
+offset = Vector2(0, -1)
+
+[node name="Node2D" type="Node2D" parent="Fortis/Camera2D"]
 
 [node name="RigidBody2D" parent="." instance=ExtResource("3_ywrwq")]
 position = Vector2(234, -456.00006)

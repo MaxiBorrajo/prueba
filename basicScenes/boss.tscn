@@ -1,0 +1,387 @@
+[gd_scene load_steps=11 format=3 uid="uid://b35raxack6y6y"]
+
+[ext_resource type="Texture2D" uid="uid://cd0bpavlqqiyu" path="res://assets/Retina/tile_archHalf.png" id="1_kvofc"]
+[ext_resource type="Texture2D" uid="uid://cu1h3wu4f5mib" path="res://assets/Retina/tile_archColumn.png" id="2_ef0k6"]
+[ext_resource type="Texture2D" uid="uid://dmdu12ka204v" path="res://assets/Retina/item_spear.png" id="3_ry61v"]
+[ext_resource type="Texture2D" uid="uid://b3l0cv2yavess" path="res://assets/Retina/item_shield.png" id="4_kles1"]
+[ext_resource type="Texture2D" uid="uid://bad28gflvtaw0" path="res://assets/Default/character_roundGreen.png" id="5_etj48"]
+[ext_resource type="Texture2D" uid="uid://ctk8thxjrowbb" path="res://assets/Default/character_roundPurple.png" id="6_h3lj5"]
+[ext_resource type="Texture2D" uid="uid://dtm5ho2w53h3r" path="res://assets/Default/character_roundRed.png" id="7_1s1j2"]
+
+[sub_resource type="Animation" id="Animation_km2bi"]
+resource_name = "reposo"
+length = 4.0
+loop_mode = 1
+step = 0.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TileArchHalf/CharacterRoundGreen:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.49, 1.98, 2.49, 2.99, 3.48, 3.97),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-0.7433872, -0.1672563, -0.7433872, -0.1672563, -0.7433872, -0.1672563, -0.7433872, -0.1672563, -0.7433872]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TileArchHalf/CharacterRoundRed:position:y")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 1.98, 2.49, 2.99, 3.49, 3.97),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [-87.4937, -106.93671, -87.4937, -106.93671, -87.4937, -106.93671, -87.4937, -106.93671, -87.4937]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TileArchHalf/CharacterRoundPurple:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.49, 2, 2.49, 2.99, 3.48, 3.99),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.5520109, 1.5932603), Vector2(0.598865, 1.2029506), Vector2(1.5520109, 1.5932603), Vector2(0.598865, 1.2029506), Vector2(1.5520109, 1.5932603), Vector2(0.598865, 1.2029506), Vector2(1.5520109, 1.5932603), Vector2(0.598865, 1.2029506), Vector2(1.5520109, 1.5932603)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TileArchHalf/TileArchColumn2:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [-0.4027402, 0.58808136, -1.2229687, -0.4027402]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TileArchHalf/TileArchColumn2:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(77.714264, -1.620285), Vector2(41.142857, -14.582311), Vector2(96, -16.20256), Vector2(77.714264, -1.620285)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TileArchHalf/TileArchColumn:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(2, 2.49, 2.98),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.44352144, -1.1126807, -1.1126807]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TileArchHalf/TileArchColumn:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(2, 2.48, 2.98),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-50.285725, -3.2405214), Vector2(-27.42856, -11.341786), Vector2(-27.42856, -11.341786)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 2.5, 2.99, 3.48),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(8.131231, 68.62195), Vector2(8.131231, 68.62195), Vector2(119.514824, 270.8266), Vector2(119.514824, 270.8266)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 2.5, 3, 3.49),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0.9248854, 1.0242834), Vector2(0.9248854, 1.0242834), Vector2(1.7263334, 1.9073132), Vector2(1.7263334, 1.9073132)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 2.5, 3, 3.49),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [1.0957907, 1.0957907, 1.0957907, 1.0957907]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("TileArchHalf/TileArchColumn2/ItemSpear:rotation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0.01, 0.51, 1.01, 1.47),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [0.9052068, 1.652379, 3.377471, 1.7573436]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("TileArchHalf/TileArchColumn2/ItemSpear:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 0.51, 0.76, 0.88, 1.01, 1.12, 1.49),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(22.23526, 24.761414), Vector2(4.6618204, 40.637505), Vector2(29.830414, 75.27167), Vector2(33.872673, 130.58255), Vector2(0.9127312, 190.0336), Vector2(33.872673, 130.58255), Vector2(53.68289, 41.92562)]
+}
+
+[sub_resource type="Animation" id="Animation_u0duv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TileArchHalf/CharacterRoundGreen:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.7433872]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TileArchHalf/CharacterRoundRed:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [-87.4937]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TileArchHalf/CharacterRoundPurple:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.5520109, 1.5932603)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("TileArchHalf/TileArchColumn2:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.4027402]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TileArchHalf/TileArchColumn2:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(77.714264, -1.620285)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("TileArchHalf/TileArchColumn:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.44352144]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("TileArchHalf/TileArchColumn:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-27.42856, -11.341786)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(119.514824, 270.8266)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:scale")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1.7263334, 1.9073132)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("TileArchHalf/TileArchColumn/ItemShield:rotation")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0957907]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("TileArchHalf/TileArchColumn2/ItemSpear:rotation")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.9052068]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("TileArchHalf/TileArchColumn2/ItemSpear:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(22.23526, 24.761414)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lc4na"]
+_data = {
+&"RESET": SubResource("Animation_u0duv"),
+&"reposo": SubResource("Animation_km2bi")
+}
+
+[node name="Boss" type="Node2D"]
+
+[node name="TileArchHalf" type="Sprite2D" parent="."]
+position = Vector2(170, 152.00002)
+scale = Vector2(0.65625, 0.6171875)
+texture = ExtResource("1_kvofc")
+
+[node name="TileArchColumn4" type="Sprite2D" parent="TileArchHalf"]
+z_index = -1
+position = Vector2(21.319702, 98.30852)
+rotation = 2.9358091
+scale = Vector2(0.8414891, 0.9170998)
+skew = 0.2205714
+texture = ExtResource("2_ef0k6")
+
+[node name="TileArchColumn2" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(77.714264, -1.620285)
+rotation = -0.4027402
+scale = Vector2(0.8838654, 0.74828005)
+skew = 0.05578184
+texture = ExtResource("2_ef0k6")
+
+[node name="ItemSpear" type="Sprite2D" parent="TileArchHalf/TileArchColumn2"]
+position = Vector2(22.23526, 24.761414)
+rotation = 0.9052068
+scale = Vector2(1.0801835, 1.2775147)
+skew = -0.20937157
+texture = ExtResource("3_ry61v")
+
+[node name="TileArchColumn" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(-27.42856, -11.341786)
+rotation = -0.44352144
+scale = Vector2(0.92862827, 0.73484886)
+skew = 0.04571104
+texture = ExtResource("2_ef0k6")
+
+[node name="ItemShield" type="Sprite2D" parent="TileArchHalf/TileArchColumn"]
+z_index = 2
+position = Vector2(119.514824, 270.8266)
+rotation = 1.0957907
+scale = Vector2(1.7263334, 1.9073132)
+skew = -0.20450962
+texture = ExtResource("4_kles1")
+
+[node name="CharacterRoundGreen" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(-45.714325, -84.25322)
+rotation = -0.7433872
+scale = Vector2(1.6088248, 1.5145568)
+skew = 0.047352433
+texture = ExtResource("5_etj48")
+
+[node name="CharacterRoundPurple" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(48.7619, -84.253204)
+rotation = 0.59241736
+scale = Vector2(1.5520109, 1.5932603)
+skew = -0.05544567
+texture = ExtResource("6_h3lj5")
+
+[node name="CharacterRoundRed" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(3.0476227, -87.4937)
+scale = Vector2(1.5238096, 1.6202532)
+texture = ExtResource("7_1s1j2")
+
+[node name="TileArchColumn3" type="Sprite2D" parent="TileArchHalf"]
+position = Vector2(-22.857162, 103.69615)
+rotation = 2.9358091
+scale = Vector2(0.841489, 0.91709965)
+skew = 0.22057152
+texture = ExtResource("2_ef0k6")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_lc4na")
+}
